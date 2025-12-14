@@ -1,0 +1,16 @@
+# CROWSAFE MOD DEVELOPMENT PROGRESS
+
+## LATEST VERSION: 0.3.1-test.1
+
+## CURRENT FEATURES
+- Metal Detector Gate **(⚠️ MAY BE REMOVED)**
+- Retractable Barrier Belts
+
+## FEATURES UNDER DEVELOPMENT
+
+- **NO FEATURES UNDER DEVELOPMENT**, DEVELOPMENT DELAYED DUE TO RELEASE OF Evacuate! 1.7.0
+
+## FEATURES TO BE ADDED
+- ISO 7001 Signs
+
+**© 2025 - Minecraft Standards Organization. All Rights Reserved.**
