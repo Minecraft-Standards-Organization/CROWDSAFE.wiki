@@ -13,4 +13,4 @@
 ## FEATURES TO BE ADDED
 - ISO 7001 Signs
 
-**© 2025 - Minecraft Standards Organization. All Rights Reserved.**
+**© 2026 - Minecraft Standards Organization. All Rights Reserved.**
